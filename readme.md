@@ -29,3 +29,26 @@ git ls-files
 |---|---|---|
 | `-o` | `--others` | **Untracked** files (not yet added to Git) |
 | `-m` | `--modified` | **Tracked** files changed in the
+
+```bash
+git commit -m "Modified the format of the readme file" readme.md
+```.
+-Saves a snapshot of your changes into your local history.
+
+
+```bash
+git push -u origin main
+```
+- Uploads your local commits to GitHub.
+- git push	Send commits to a remote
+- -u	Short for --set-upstream: link your local main to origin/main permanently
+- origin	Which remote: the nickname for your GitHub URL
+- main	Which branch to push
+
+```bash
+git log --oneline --graph
+```
+
+- git log	List commits, newest first
+- --oneline	One line per commit: short hash plus message, instead of the full author, date and message
+- --graph	Draw the branch and merge lines (*, |, |\) on the left
