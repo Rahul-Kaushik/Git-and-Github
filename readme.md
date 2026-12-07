@@ -1,16 +1,31 @@
+# Git Commands – Notes
+
+## `git status`
+Shows the current state of the repository in a **human-friendly** format.
+
+- Groups files into sections: *staged*, *modified (not staged)*, *untracked*
+- Shows which branch you are on and whether it is ahead/behind the remote
+- Suggests the next command to run (hints) and uses color
+
+```bash
 git status
-# Gives the complete human readable form of repository
-# is designed for humans to read—it groups files into categories, adds helpful tips, and uses color coding.
+```
 
+---
+
+## `git ls-files`
+Lists the files Git is **tracking** (files in the index / staging area).
+
+- A **plumbing** (low-level) command: output is a plain list of file paths
+- No colors or tips – easy to pipe into tools like `grep`, `xargs`, or scripts
+
+```bash
 git ls-files
-# displays information about files in Git index(staging area) and your working directory. Simply outputs a clean list of every file that git is currently tracking in your repo. • s a "plumbing" (low-level) command designed to give you a raw, predictable list of file paths that you can easily pass to tools like grep, xargs, or shell scripts.
+```
 
+### Useful options
 
-git ls-files -o
-# outputs a rae unformatted list of only untracked files
-
--m or --modified
-# Tracked files that have been modified since the last commit.
-
-
-
+| Option | Long form | Shows |
+|---|---|---|
+| `-o` | `--others` | **Untracked** files (not yet added to Git) |
+| `-m` | `--modified` | **Tracked** files changed in the
