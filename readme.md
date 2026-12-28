@@ -48,7 +48,13 @@ git push -u origin main
 ```bash
 git log --oneline --graph
 ```
-
 - git log	List commits, newest first
 - --oneline	One line per commit: short hash plus message, instead of the full author, date and message
 - --graph	Draw the branch and merge lines (*, |, |\) on the left
+
+
+```bash
+it diff day4/strings.py |colordiff
+```
+- git diff <filename>|colordiff
+- --This will show the diff output to screen terminal coloured for clear visibility
