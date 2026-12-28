@@ -30,11 +30,17 @@ git ls-files
 | `-o` | `--others` | **Untracked** files (not yet added to Git) |
 | `-m` | `--modified` | **Tracked** files changed in the
 
+
+## `git commit`
+Saves a snapshot of your changes into your local history.
+
 ```bash
 git commit -m "Modified the format of the readme file" readme.md
-```.
--Saves a snapshot of your changes into your local history.
+```
+---
+- Saves a snapshot of your changes into your local history.
 
+## `git push`
 
 ```bash
 git push -u origin main
@@ -45,6 +51,8 @@ git push -u origin main
 - origin	Which remote: the nickname for your GitHub URL
 - main	Which branch to push
 
+## `git log`
+
 ```bash
 git log --oneline --graph
 ```
@@ -52,9 +60,10 @@ git log --oneline --graph
 - --oneline	One line per commit: short hash plus message, instead of the full author, date and message
 - --graph	Draw the branch and merge lines (*, |, |\) on the left
 
+## `git diff`
 
 ```bash
-it diff day4/strings.py |colordiff
+git diff day4/strings.py |colordiff
 ```
 - git diff <filename>|colordiff
 - --This will show the diff output to screen terminal coloured for clear visibility
